@@ -1,0 +1,682 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <meta name="description" content="Henil Upadhyay — GIS Project Manager, Geospatial Specialist and NAKSHA Master Trainer.">
+    <meta name="theme-color" content="#050706">
+
+    <title>Henil Upadhyay | Geospatial Project Leader</title>
+    <div class="work-card"
+     data-popup-title="NAKSHA – National Geospatial Programme"
+     data-popup-text="Worked on the NAKSHA initiative under the Department of Land Resources. Contributed to cadastral map georeferencing, GIS implementation, training and coordination with government stakeholders.">
+    </div>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script defer src="{{ url_for('static', filename='js/main.js') }}"></script>
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <a class="brand" href="#home">
+        <span class="brand-symbol">H</span>
+        <span class="brand-name">
+            HENIL UPADHYAY
+            <small>GEOSPATIAL PROJECT LEADER</small>
+        </span>
+    </a>
+
+    <nav id="nav">
+      <a href="{{ url_for('static', filename='files/Henil_Upadhyay_Professional_Resume.pdf') }}"
+        class="resume-download"
+        download="Henil_Upadhyay_Professional_Resume.pdf">
+
+      <span>↓</span> Download My Resume
+      </a>
+      
+        <a href="#about">Profile</a>
+        <a href="#impact">Impact</a>
+        <a href="#experience">Journey</a>
+        <a href="#projects">Projects</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Let's connect ↗</a>
+    </nav>
+
+</header>
+
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="hero shell" id="home">
+
+    <div class="hero-copy reveal">
+
+        <div class="availability">
+            <span class="pulse"></span>
+            OPEN TO INTERNATIONAL OPPORTUNITIES
+        </div>
+
+        <p class="micro-label">
+            GIS PROJECT MANAGER · LAND INFORMATION · WEBGIS
+        </p>
+
+        <h1>
+            Turning spatial<br>
+            complexity into<br>
+            <em>real-world impact.</em>
+        </h1>
+
+        <p class="hero-intro">
+            I'm <strong>Henil Upadhyay</strong> — a geospatial professional
+            leading large-scale GIS, cadastral mapping and land-information
+            programmes, where data quality meets public impact.
+        </p>
+
+        <div class="hero-ctas">
+
+            <a class="btn-primary" href="#projects">
+                Explore selected work <span>↗</span>
+            </a>
+
+            <a class="btn-quiet" href="mailto:{{ profile.email }}">
+                Get in touch ↗
+            </a>
+
+        </div>
+
+        <div class="hero-bottom">
+            <span>⌖ {{ profile.location }}</span>
+            <span class="mono">7+ YEARS BUILDING GEOINTELLIGENCE</span>
+        </div>
+
+    </div>
+
+
+    <!-- GIS VISUAL -->
+
+    <div class="hero-stage reveal">
+
+        <div class="stage-head">
+            <span>FIG. 01 — SPATIAL INTELLIGENCE</span>
+            <span class="stage-live"><i></i> LIVE PROFILE</span>
+        </div>
+
+        <div class="map-window">
+
+            <div class="map-grid"></div>
+
+            <div class="map-orbit orbit-a"></div>
+            <div class="map-orbit orbit-b"></div>
+
+            <svg class="map-lines" viewBox="0 0 620 620" role="img" aria-label="Abstract geospatial topographic map">
+
+                <defs>
+                    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+                        <stop offset="0" stop-color="#b9f56c" stop-opacity=".18"/>
+                        <stop offset="1" stop-color="#53d6b5" stop-opacity=".02"/>
+                    </linearGradient>
+                </defs>
+
+                <path d="M60 80 C150 20 210 70 260 120 S370 160 420 110 S540 100 570 170 L550 280 C500 330 520 390 450 430 S360 540 280 510 S170 570 110 500 S70 390 30 330Z"
+                      fill="url(#land)" stroke="#9ce86c" stroke-opacity=".45"/>
+
+                <g fill="none" stroke="#8cce83" stroke-opacity=".3" stroke-width="1.2">
+
+                    <path d="M35 170 C120 90 190 110 250 160 S360 210 440 150 S540 150 590 210"/>
+                    <path d="M20 210 C110 130 190 150 250 200 S360 250 450 190 S550 190 600 250"/>
+                    <path d="M10 255 C100 180 190 195 255 245 S365 295 455 235 S555 235 610 300"/>
+                    <path d="M20 310 C110 235 190 245 260 295 S370 345 460 285 S560 290 610 350"/>
+                    <path d="M40 365 C130 285 210 300 270 350 S380 400 470 345 S560 350 600 410"/>
+                    <path d="M65 420 C145 350 220 355 285 405 S390 455 480 400 S550 410 580 465"/>
+                    <path d="M90 475 C170 410 235 410 300 460 S400 510 490 455"/>
+
+                </g>
+
+                <g stroke="#b9f56c" stroke-width="1" fill="#b9f56c">
+                    <circle cx="330" cy="275" r="5"/>
+                    <circle cx="330" cy="275" r="13" fill="none" opacity=".6"/>
+                    <circle cx="455" cy="390" r="4"/>
+                    <circle cx="180" cy="190" r="4"/>
+                </g>
+
+                <path d="M180 190 Q250 150 330 275 T455 390"
+                      fill="none"
+                      stroke="#b9f56c"
+                      stroke-width="1.5"
+                      stroke-dasharray="5 8"
+                      opacity=".8"/>
+
+            </svg>
+
+            <div class="map-crosshair cross-one">
+                26°50' N<br>80°56' E
+            </div>
+
+            <div class="map-crosshair cross-two">
+                INDIA / IN
+            </div>
+
+            <div class="map-coordinate">
+                26.8467° N<br>
+                80.9462° E
+            </div>
+
+            <div class="map-caption">
+                <span class="caption-index">01 / 03</span>
+
+                <strong>GEOSPATIAL SYSTEMS</strong>
+
+                <small>
+                    From field intelligence to decision-ready data.
+                </small>
+            </div>
+
+        </div>
+
+        <div class="stage-foot">
+            <span>CADASTRE · REMOTE SENSING · SPATIAL DATA</span>
+            <span>UTTAR PRADESH, INDIA</span>
+        </div>
+
+        <div class="floating-chip">
+            <span class="chip-icon">⌖</span>
+            <span>
+                <b>GROUND TO GOVERNANCE</b>
+                <small>Connecting people, place & data</small>
+            </span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- IMPACT SECTION -->
+
+<section class="impact shell reveal" id="impact">
+
+    <div class="impact-heading">
+        <span class="section-no">01 / MEASURABLE IMPACT</span>
+
+        <p>
+            Scale is meaningful<br>
+            when it creates change.
+        </p>
+    </div>
+
+    <div class="impact-metrics">
+
+        <div class="metric">
+            <strong>07<span>+</span></strong>
+            <small>YEARS IN GEOSPATIAL DELIVERY</small>
+        </div>
+
+        <div class="metric">
+            <strong>5<span>Cr+</span></strong>
+            <small>LAND PARCELS SUPPORTED</small>
+        </div>
+
+        <div class="metric">
+            <strong>270<span>+</span></strong>
+            <small>GOVERNMENT OFFICIALS TRAINED</small>
+        </div>
+
+        <div class="metric">
+            <strong>01</strong>
+            <small>MISSION — BETTER LAND INFORMATION</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section shell" id="about">
+
+    <div class="section-top reveal">
+        <span class="section-no">02 / THE PROFILE</span>
+        <span class="section-aside">STRATEGY × TECHNOLOGY × EXECUTION</span>
+    </div>
+
+    <div class="profile-photo-wrap">
+    <div class="profile-photo-glow"></div>
+    <img src="{{ url_for('static', filename='images/profile.jpg') }}"
+         alt="Henil Upadhyay - GIS Project Manager"
+         class="profile-photo">
+    <span class="photo-status">GIS PROJECT MANAGER</span>
+    </div>
+    
+    <div class="profile-layout">
+
+        <h2 class="display-heading reveal">
+            A GIS leader<br>
+            with a <em>field-first</em><br>
+            point of view.
+        </h2>
+
+        <div class="profile-copy reveal">
+
+            <p class="lead-copy">
+                {{ profile.summary }}
+            </p>
+
+            <p>
+                My experience connects geospatial technology with the realities
+                of implementation: coordinating multidisciplinary teams,
+                building reliable spatial workflows, maintaining quality at
+                scale and translating complex datasets into useful information
+                for decision-makers.
+            </p>
+
+            <a class="under-link"
+               href="{{ profile.linkedin }}"
+               target="_blank"
+               rel="noopener">
+                View professional profile ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="focus-strip reveal">
+
+        <div>
+            <span>01</span>
+            <b>LAND & CADASTRE</b>
+            <small>Georeferencing · Land records · Parcel data</small>
+        </div>
+
+        <div>
+            <span>02</span>
+            <b>SPATIAL INFRASTRUCTURE</b>
+            <small>PostGIS · GeoServer · WebGIS</small>
+        </div>
+
+        <div>
+            <span>03</span>
+            <b>PROGRAMME LEADERSHIP</b>
+            <small>Delivery · QA/QC · Capacity building</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+
+<section class="section section-dark" id="experience">
+
+    <div class="shell">
+
+        <div class="section-top reveal">
+            <span class="section-no">03 / CAREER JOURNEY</span>
+            <span class="section-aside">2018 — PRESENT</span>
+        </div>
+
+        <div class="section-title-row reveal">
+
+            <h2 class="display-heading">
+                Built through<br>
+                <em>doing the work.</em>
+            </h2>
+
+            <p class="title-description">
+                From hands-on GIS engineering to programme leadership —
+                delivering spatial solutions across governance,
+                infrastructure and rural development.
+            </p>
+
+        </div>
+
+        <div class="career-list">
+
+            {% for job in experience %}
+
+            <article class="career-item reveal">
+
+                <div class="career-date">
+                    {{ job.period }}
+                </div>
+
+                <div class="career-main">
+
+                    <div class="career-heading">
+
+                        <div>
+                            <h3>{{ job.role }}</h3>
+
+                            <p>{{ job.company }}</p>
+
+                            {% if job.location %}
+                            <small>{{ job.location }}</small>
+                            {% endif %}
+                        </div>
+
+                        <span class="career-number">
+                            0{{ loop.index }}
+                        </span>
+
+                    </div>
+
+                    <ul>
+                        {% for point in job.points %}
+                        <li>{{ point }}</li>
+                        {% endfor %}
+                    </ul>
+
+                </div>
+
+            </article>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+
+<section class="section shell" id="projects">
+
+    <div class="section-top reveal">
+        <span class="section-no">04 / SELECTED WORK</span>
+        <span class="section-aside">GEOSPATIAL PROGRAMMES</span>
+    </div>
+
+    <div class="section-title-row reveal">
+
+        <h2 class="display-heading">
+            Projects with<br>
+            <em>purpose & scale.</em>
+        </h2>
+
+        <p class="title-description">
+            A selection of programmes where spatial data, field operations
+            and structured delivery come together.
+        </p>
+
+    </div>
+
+    <div class="work-grid">
+
+        {% for title, description in projects %}
+
+        <article class="work-card reveal">
+
+            <div class="work-visual visual-{{ loop.index }}">
+
+                <span class="work-id">
+                    0{{ loop.index }} / GEO PROJECT
+                </span>
+
+                <div class="visual-contours"></div>
+
+                <div class="visual-marker">✳</div>
+
+                <span class="work-domain">
+                    SPATIAL INTELLIGENCE
+                </span>
+
+            </div>
+
+            <div class="work-card"
+              data-popup-title="{{ title }}"
+              data-popup-text="{{ description }}"
+              onclick="openProjectPopup(this)">
+
+            <h3>{{ title }}</h3>
+            <p>{{ description }}</p>
+
+            <span class="work-arrow">View Details →</span>
+            </div>
+
+        </article>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+
+<!-- EXPERTISE -->
+
+<section class="section section-dark" id="expertise">
+
+    <div class="shell">
+
+        <div class="section-top reveal">
+            <span class="section-no">05 / TECHNICAL EXPERTISE</span>
+            <span class="section-aside">GEOSPATIAL TOOLKIT</span>
+        </div>
+
+        <div class="section-title-row reveal">
+
+            <h2 class="display-heading">
+                A practical<br>
+                <em>geospatial stack.</em>
+            </h2>
+
+            <p class="title-description">
+                A cross-functional toolkit spanning GIS production,
+                spatial data infrastructure, earth observation,
+                field surveying and automation.
+            </p>
+
+        </div>
+
+        <div class="expertise-grid">
+
+            {% for category, items in skills.items() %}
+
+            <div class="expertise-card reveal">
+
+                <span class="expertise-index">
+                    0{{ loop.index }}
+                </span>
+
+                <h3>{{ category }}</h3>
+
+                <div class="pills">
+
+                    {% for item in items %}
+                    <span>{{ item }}</span>
+                    {% endfor %}
+
+                </div>
+
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION -->
+
+<section class="section shell" id="education">
+
+    <div class="section-top reveal">
+        <span class="section-no">06 / EDUCATION & CREDENTIALS</span>
+        <span class="section-aside">ACADEMIC FOUNDATION</span>
+    </div>
+
+    <div class="education-layout reveal">
+
+        <h2 class="display-heading">
+            Grounded in<br>
+            <em>knowledge.</em>
+        </h2>
+
+        <div class="education-list">
+
+            <div class="education-item">
+
+                <span>2018</span>
+
+                <div>
+                    <h3>M.Sc. Geoinformatics</h3>
+                    <p>Sardar Patel University, Gujarat</p>
+                </div>
+
+                <b>92.10%</b>
+
+            </div>
+
+            <div class="education-item">
+
+                <span>2016</span>
+
+                <div>
+                    <h3>B.C.A. — Computer Science</h3>
+                    <p>Veer Narmad South Gujarat University</p>
+                </div>
+
+                <b>74%</b>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="credentials reveal">
+
+        <span class="section-no">
+            CERTIFICATIONS & RECOGNITION
+        </span>
+
+        <div class="credential-grid">
+
+            {% for cert in certifications %}
+
+            <div>
+                <i>✳</i>
+                {{ cert }}
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <div class="shell contact-shell reveal">
+
+        <div>
+
+            <span class="section-no">
+                07 / START A CONVERSATION
+            </span>
+
+            <h2>
+                Let's make<br>
+                something <em>matter.</em>
+            </h2>
+
+            <p>
+                For GIS leadership opportunities, geospatial collaborations
+                and conversations around land-information systems,
+                I’d be glad to connect.
+            </p>
+
+        </div>
+
+        <div class="contact-panel">
+
+            <span class="contact-overline">
+                DIRECT CONTACT
+            </span>
+
+            <a class="contact-email" href="mailto:{{ profile.email }}">
+                {{ profile.email }} ↗
+            </a>
+
+            <div class="contact-divider"></div>
+
+            <span class="contact-overline">
+                PROFESSIONAL NETWORK
+            </span>
+
+            <a class="contact-link"
+               href="{{ profile.linkedin }}"
+               target="_blank"
+               rel="noopener">
+                Connect on LinkedIn ↗
+            </a>
+
+            <div class="contact-location">
+                ⌖ {{ profile.location }}
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer shell">
+
+    <a class="brand" href="#home">
+
+        <span class="brand-symbol">H</span>
+
+        <span class="brand-name">
+            HENIL UPADHYAY
+            <small>GEOSPATIAL PROJECT LEADER</small>
+        </span>
+
+    </a>
+
+    <p>
+        Thoughtful geospatial work. Measurable real-world impact.
+    </p>
+
+    <span>
+        © {{ year }} · ALL RIGHTS RESERVED
+    </span>
+
+</footer>
+<div class="info-modal" id="infoModal">
+    <div class="info-modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+        <span class="modal-label">DETAILS</span>
+        <h2 id="modalTitle">Project Details</h2>
+        <div id="modalDescription"></div>
+    </div>
+</div>
+</body>
+</html>
