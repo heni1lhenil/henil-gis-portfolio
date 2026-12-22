@@ -1491,4 +1491,26 @@ section h3 {
         padding: 10px;
     }
 }
+@media (max-width: 900px) {
 
+    .menu-toggle {
+        display: block !important;
+        position: relative;
+        z-index: 10001;
+        cursor: pointer;
+        color: white;
+        font-size: 20px;
+    }
+
+    #nav.open {
+        display: flex !important;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 10000;
+        background: #101c30;
+        flex-direction: column;
+        padding: 20px;
+    }
+}
