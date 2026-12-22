@@ -24,6 +24,7 @@
 
 <body>
 
+
 <header class="topbar">
 
     <a class="brand" href="#home">
@@ -33,16 +34,25 @@
             <small>GEOSPATIAL PROJECT LEADER</small>
         </span>
     </a>
-    
-     <a href="{{ url_for('static', filename='files/Henil_Upadhyay_Professional_Resume.pdf') }}"
-        class="resume-download"
-        download="Henil_Upadhyay_Professional_Resume.pdf">
 
-      <span>↓</span> Download My Resume
-      </a>
+    <a href="{{ url_for('static', filename='files/Henil_Upadhyay_Professional_Resume.pdf') }}"
+       class="resume-download"
+       download="Henil_Upadhyay_Professional_Resume.pdf">
+        <span>↓</span> Download Resume
+    </a>
+
+    <!-- MOBILE MENU BUTTON -->
+    <button class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="nav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
     <nav id="nav">
-     
-      
         <a href="#about">Profile</a>
         <a href="#impact">Impact</a>
         <a href="#experience">Journey</a>
@@ -53,6 +63,7 @@
     </nav>
 
 </header>
+
 
 <main>
 
