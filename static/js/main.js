@@ -1,24 +1,54 @@
 
 document.addEventListener("DOMContentLoaded", function () {
 
-    // Mobile navigation
-    const nav = document.querySelector("nav");
+    // =====================================
+    // MOBILE NAVIGATION - SINGLE CLICK HANDLER
+    // =====================================
 
-    const menuButton = document.querySelector(".menu-toggle");
+    const menuButton = document.getElementById("menuToggle");
+    const nav = document.getElementById("nav");
 
     if (menuButton && nav) {
-        menuButton.addEventListener("click", function () {
-            nav.classList.toggle("open");
+
+        menuButton.addEventListener("click", function (event) {
+            event.preventDefault();
+            event.stopPropagation();
+
+            const isOpen = nav.classList.toggle("open");
+
+            menuButton.setAttribute("aria-expanded", isOpen);
+            menuButton.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
         });
 
+        // Close menu after selecting a navigation link
         nav.querySelectorAll("a").forEach(function (link) {
             link.addEventListener("click", function () {
                 nav.classList.remove("open");
+                menuButton.setAttribute("aria-expanded", "false");
             });
         });
+
+        // Close menu when clicking outside
+        document.addEventListener("click", function (event) {
+            if (
+                nav.classList.contains("open") &&
+                !nav.contains(event.target) &&
+                !menuButton.contains(event.target)
+            ) {
+                nav.classList.remove("open");
+                menuButton.setAttribute("aria-expanded", "false");
+            }
+        });
+
     }
 
-    // Scroll reveal animation
+    // =====================================
+    // SCROLL REVEAL ANIMATION
+    // =====================================
+
     const revealElements = document.querySelectorAll(".reveal");
 
     if ("IntersectionObserver" in window) {
@@ -28,11 +58,8 @@ document.addEventListener("DOMContentLoaded", function () {
             entries.forEach(function (entry) {
 
                 if (entry.isIntersecting) {
-
                     entry.target.classList.add("visible");
-
                     observer.unobserve(entry.target);
-
                 }
 
             });
@@ -53,61 +80,56 @@ document.addEventListener("DOMContentLoaded", function () {
 
     }
 
-});
-// ===== CLICKABLE INFORMATION POPUPS =====
+    // =====================================
+    // PROJECT INFORMATION POPUPS
+    // =====================================
 
-document.querySelectorAll('[data-popup-title]').forEach(item => {
-    item.addEventListener('click', () => {
-        document.getElementById('modalTitle').textContent =
-            item.dataset.popupTitle;
+    const modal = document.getElementById("infoModal");
+    const modalClose = document.getElementById("modalClose");
+    const modalTitle = document.getElementById("modalTitle");
+    const modalDescription = document.getElementById("modalDescription");
 
-        document.getElementById('modalDescription').textContent =
-            item.dataset.popupText || 'More information coming soon.';
+    document.addEventListener("click", function (event) {
 
-        document.getElementById('infoModal').classList.add('active');
-    });
-});
+        const project = event.target.closest("[data-popup-title]");
 
-function closeInfoModal() {
-    document.getElementById('infoModal').classList.remove('active');
-}
+        if (!project || !modal) return;
 
-document.getElementById('modalClose')
-    .addEventListener('click', closeInfoModal);
+        if (modalTitle) {
+            modalTitle.textContent = project.dataset.popupTitle;
+        }
 
-document.getElementById('infoModal')
-    .addEventListener('click', function(event) {
-        if (event.target === this) closeInfoModal();
-    });
+        if (modalDescription) {
+            modalDescription.textContent =
+                project.dataset.popupText || "More information coming soon.";
+        }
 
-document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') closeInfoModal();
-});
-
-
-// MOBILE NAVIGATION TOGGLE
-
-const menuToggle = document.getElementById("menuToggle");
-const navigation = document.getElementById("nav");
-
-if (menuToggle && navigation) {
-
-    menuToggle.addEventListener("click", function () {
-
-        const isOpen = navigation.classList.toggle("open");
-
-        menuToggle.setAttribute("aria-expanded", isOpen);
-        menuToggle.setAttribute(
-            "aria-label",
-            isOpen ? "Close navigation menu" : "Open navigation menu"
-        );
+        modal.classList.add("active");
 
     });
 
-    navigation.querySelectorAll("a").forEach(link => {
-        link.addEventListener("click", function () {
-            navigation.classList.remove("open");
-            menuToggle.setAttribute("aria-expanded", "false");
+    function closeInfoModal() {
+        if (modal) {
+            modal.classList.remove("active");
+        }
+    }
+
+    if (modalClose) {
+        modalClose.addEventListener("click", closeInfoModal);
+    }
+
+    if (modal) {
+        modal.addEventListener("click", function (event) {
+            if (event.target === modal) {
+                closeInfoModal();
+            }
         });
+    }
+
+    document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") {
+            closeInfoModal();
+        }
     });
-}
+
+});
