@@ -83,3 +83,31 @@ document.getElementById('infoModal')
 document.addEventListener('keydown', event => {
     if (event.key === 'Escape') closeInfoModal();
 });
+
+
+// MOBILE NAVIGATION TOGGLE
+
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("nav");
+
+if (menuToggle && navigation) {
+
+    menuToggle.addEventListener("click", function () {
+
+        const isOpen = navigation.classList.toggle("open");
+
+        menuToggle.setAttribute("aria-expanded", isOpen);
+        menuToggle.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation menu" : "Open navigation menu"
+        );
+
+    });
+
+    navigation.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", function () {
+            navigation.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+        });
+    });
+}
